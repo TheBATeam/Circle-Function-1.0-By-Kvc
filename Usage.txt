@@ -28,5 +28,5 @@
  
  Now, you can execute the code saved in '_Result' variable, using 'Batbox.exe'
  file...
- www.thebateam.org
- #TheBATeam
+ https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)
+ #TheBATeam (Now Batch-Man)

@@ -5,8 +5,8 @@ REM This circle Algorithm is not created by kvc, but function is created [not co
 REM Easy to use, and making it more efficient for printing at once using batbox.exe plugin.
 
 REM Created and Modified by Kvc, at 12:15 AM, 23.2.2016
-REM For more, visit: www.thebateam.org
-REM #TheBATeam
+REM For more, visit: https://batch-man.com
+REM #TheBATeam (Now Batch-Man)
 
 REM Checking for various parameters of the function...
 If /i "%~1" == "/?" (goto :help)
@@ -99,6 +99,6 @@ Echo. Example: Call Circle 15 15 5 111 0a _Result
 Echo. 
 Echo. Now, you can execute the code saved in '_Result' variable, using 'Batbox.exe'
 Echo. file...
-Echo. www.thebateam.org
-Echo. #TheBATeam
+Echo. https://batch-man.com
+Echo. #TheBATeam ^(Now Batch-Man^)
 goto :End
